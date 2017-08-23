@@ -1,4 +1,3 @@
-# Fagdag - PWA
 > Vi skal lage ein applikasjon som hentar ut kontaktinformasjon frå våre kjære kollegaer i Sonat og deretter presentere denne informasjonen i form av kontakt-kort. Dataen er gjort tilgjengelig [her](https://sonat-fagdag-pwa.firebaseio.com/employees.json). Kvar person kan ha følgande informasjon tilgjengeleg:
 
 ```
