@@ -48,6 +48,8 @@ Vi skal lage service workeren vår (`sw.js`) som seinare skal ta seg av å lagre
 - Huk av checkboxen `Update on reload` under fanen `Application` i Chrome dev tools
 - Registrer lyttere for eventene `install` og `fetch`.
 - Logg ei melding i callback på følgande måte.
+> Hint! `sw.js` du skal jobbe på ligger under `/src/`
+
 ```
 self.addEventListener('install', (e) => {
   console.log('[sw] onInstall');
@@ -64,6 +66,7 @@ Web App Manifestet er ei enkel JSON fil som lar deg kontrollere korleis applikas
 ## Oppgåve 3 - Cache [App Shell](https://developers.google.com/web/fundamentals/architecture/app-shell)
 App "shell" er minimum av javascript, html og css som trengs for at applikasjonen skal kunne laste og rendre eit GUI til brukaren. Les meir om App Shell [her](https://developers.google.com/web/fundamentals/architecture/app-shell). I denne oppgåva skal du lagre alle filene i vårt app shell i cache. Når du er ferdig skal du kunne inspisere `Application > Cache > Cache Storage` i Chrome Devtools og sjå alle filene lista ut der.
 > Hint! [Denne sida](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers) kan være til hjelp
+
 > Hint! Dette er filene i vårt app shell:
 
 ```
