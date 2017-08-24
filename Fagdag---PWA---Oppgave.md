@@ -86,6 +86,22 @@ Vi har laga ei enkel html-side vi skal vise når vi ikkje har internettilkobling
 ## Oppgåve 4 - Lagre applikasjonsdata (kontaktinformasjon) i cache eller i indexdb
 Vi opererer med relativt statiske data, som kontaktinformasjon. Denne informasjonen lar seg fint lagre i cache slik at den er tilgjengeleg også offline. Bruk `sw.js` til å lagre desse dataene i tillegg til statiske filer som css, js og html. Når du har gjort denne oppgåva skal du kunne huke av `Offline`, under `Application > Service Workers` og fortsatt få opp ansattdata når du laster sida på nytt.
 > Hint! Det kan være lurt å lage ein eigen cache-indeks for desse dataene slik at cache kan invalideres separat.
+> Hint! Vi må her utvide lista med filer vi vil cache, ettersom vi skal returnere index.html og ikkje offline.html når vi er uten nett:
+
+```
+const appShellFiles = [
+  '/',
+  '/index.html'
+  '/offline.html',
+  '/manifest.json',
+  '/app.js',
+  '/icons/sonat_200x200.png',
+  '/icons/sonat_400x400.jpg',
+  '/icons/sonat_32x32.png',
+  '/style.css',
+  '/cards.css'
+];
+```
 
 ## Oppgåve 5 - Oppdater data cache (ansatt-data) når web appen blir lasta og vi har internettilkobling
 Vi _har_ allerede ansatt-data i cache, men det er jo litt synd om denne dataen aldri blir oppdatert! Det skal du få orden på no. Når denne oppgåva er gjort skal du kunne oppdatere statusen din, gå tilbake til hovudsida og sjå at den nye statusen din er satt. Gå offline og verifiser at den nye statusen fortsatt er satt. Før du begynner må du slå av `Update on reload` i Chrome devtools, under `Application > Service Workers`.
