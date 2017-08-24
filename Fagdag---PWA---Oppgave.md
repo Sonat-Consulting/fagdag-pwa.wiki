@@ -56,8 +56,10 @@ self.addEventListener('install', (e) => {
 - Observer konsollen når sida lastar og merk deg når desse eventene blir fyrt.
 
 ## Oppgåve 2 - Lag [manifest](https://developers.google.com/web/fundamentals/engage-and-retain/web-app-manifest/)
-Web App Manifestet er ei enkel JSON fil som lar deg kontrollere korleis applikasjonen din vil sjå ut og oppføre seg dersom den blir lagra som snarvei på smarttelefonar. Les meir om Web App Manifest [her](https://developers.google.com/web/fundamentals/engage-and-retain/web-app-manifest/).
-> TODO
+Web App Manifestet er ei enkel JSON fil som lar deg kontrollere korleis applikasjonen din vil sjå ut og oppføre seg dersom den blir lagra som snarvei på smarttelefonar. Les meir om Web App Manifest [her](https://developers.google.com/web/fundamentals/engage-and-retain/web-app-manifest/). Når du er ferdig med denne oppgåva skal du kunne åpne `Application > Manifest` og sjå tilsvarande grafikk som under.
+> Hint! `manifest.json` ligger under `/dist/`
+
+
 
 ## Oppgåve 3 - Cache [App Shell](https://developers.google.com/web/fundamentals/architecture/app-shell)
 App "shell" er minimum av javascript, html og css som trengs for at applikasjonen skal kunne laste og rendre eit GUI til brukaren. Les meir om App Shell [her](https://developers.google.com/web/fundamentals/architecture/app-shell). I denne oppgåva skal du lagre alle filene i vårt app shell i cache. Når du er ferdig skal du kunne inspisere `Application > Cache > Cache Storage` i Chrome Devtools og sjå alle filene lista ut der.
