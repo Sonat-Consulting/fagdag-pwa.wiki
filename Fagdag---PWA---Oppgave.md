@@ -68,8 +68,16 @@ Web App Manifestet er ei enkel JSON fil som lar deg kontrollere korleis applikas
 > TODO
 
 ## Oppgåve 3 - Returner App Shell frå cache
-Når sida 
-> TODO
+I forrige oppgåve lagra vi alle filene som inngår i App Shell i cache. I denne oppgåva skal vi returnere desse filene fra cache i staden for å gå på nettverket for å finne dei. Når du er ferdig skal du kunne sjå i fanen `Network` i Chrome Dev Tools at desse filene blir returnert frå cache. 
+> Hint! Ved nettverksforespørsler blir eventen `fetch` fyrt.
+> Hint! Dersom du står fast kan kanskje metoden under være til hjelp.
+
+```
+const getCachedFiles = e =>
+  caches.match(e.request)
+    .then(response => response || fetch(e.request))
+    .catch(handleOffline(e));
+```
 
 ## Oppgåve 3 - Vis `offline.html` når appen blir lasta uten internettilkobling
 Vi har laga ei enkel html-side vi skal vise når vi ikkje har internettilkobling, som erstatning for den kjedelige chrome-sida `This site can’t be reached`. Når denne oppgåva er ferdig skal vi kunne sjå vår custom offline-side når du laster appen på nytt uten nett.
