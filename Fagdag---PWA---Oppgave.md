@@ -106,7 +106,7 @@ const getCachedFiles = e =>
 Vi har laga ei enkel html-side vi skal vise når vi ikkje har internettilkobling, som erstatning for den kjedelige chrome-sida `This site can’t be reached`. Når denne oppgåva er ferdig skal vi kunne sjå vår custom offline-side når du laster appen på nytt uten nett.
 > Hint! Når `e.request.mode` er `'navigate'` i `fetch` event, så betyr dette at dette er lasting av nettside og ikkje lasting av ein ressurs (css, js, etc.)
 
-## Oppgåve 4 - Lagre applikasjonsdata (kontaktinformasjon) i cache eller i indexdb
+## Oppgåve 6 - Lagre applikasjonsdata (kontaktinformasjon) i cache eller i indexdb
 Vi opererer med relativt statiske data, som kontaktinformasjon. Denne informasjonen lar seg fint lagre i cache slik at den er tilgjengeleg også offline. Bruk `sw.js` til å lagre desse dataene i tillegg til statiske filer som css, js og html. Når du har gjort denne oppgåva skal du kunne huke av `Offline`, under `Application > Service Workers` og fortsatt få opp ansattdata når du laster sida på nytt.
 > Hint! Det kan være lurt å lage ein eigen cache-indeks for desse dataene slik at cache kan invalideres separat.
 
@@ -127,7 +127,7 @@ const appShellFiles = [
 ];
 ```
 
-## Oppgåve 6 - Oppdater data cache (ansatt-data) når web appen blir lasta og vi har internettilkobling
+## Oppgåve 7 - Oppdater data cache (ansatt-data) når web appen blir lasta og vi har internettilkobling
 Vi _har_ allerede ansatt-data i cache, men det er jo litt synd om denne dataen aldri blir oppdatert! Det skal du få orden på no. Når denne oppgåva er gjort skal du kunne oppdatere statusen din, gå tilbake til hovudsida og sjå at den nye statusen din er satt. Gå offline og verifiser at den nye statusen fortsatt er satt. Før du begynner må du slå av `Update on reload` i Chrome devtools, under `Application > Service Workers`.
 > Hint! Lytteren vi har registrert på eventen `fetch` vil bli trigget når `getEmployees` blir kalt. Ellers kan det være greit å vite at `navigator.onLine` returnerer ein `boolean` som kan bli nyttig.
 
@@ -142,11 +142,11 @@ const fetchEmployeeData = request =>
       .catch(error => { /* No internet connection */ });
 ```
 
-## Oppgåve 7 - Lagre profilbilder i cache for offline bruk
+## Oppgåve 8 - Lagre profilbilder i cache for offline bruk
 I denne oppgåva skal du forsøke å lagre profilbildene i cache slik at vi får ein fullgod opplevelse, også offline.
 > Hint! `fetch(url)` returnerer promise som resolver med eit response objekt. Les meir på [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch). Ansatt-data finnes [her](https://sonat-fagdag-pwa.firebaseio.com/employees.json).
 
-## Oppgåve 8 - Oppdater status offline, synkroniser når du får tilbake internettforbindelsen
+## Oppgåve 9 - Oppdater status offline, synkroniser når du får tilbake internettforbindelsen
 Bruk indexdb til å oppdatere status for ansatte når du er offline. Når du igjen får nettverk bruker du `sw.js` til å synkronisere database med lokal data.
 > Her har du komt lenger enn forfatteren, så du er on your own. Indexdb er kjent for å ha eit litt vanskelig API å jobbe med, men det finnes pakkar som feks. [idb](https://www.npmjs.com/package/idb) som tilbyr eit meir vennleg API på toppen av indexdb.
 
