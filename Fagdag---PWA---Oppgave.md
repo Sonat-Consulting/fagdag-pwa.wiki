@@ -55,11 +55,11 @@ self.addEventListener('install', (e) => {
 ```
 - Observer konsollen når sida lastar og merk deg når desse eventene blir fyrt.
 
-## Oppgåve 3 - Lag [manifest](https://developers.google.com/web/fundamentals/engage-and-retain/web-app-manifest/)
+## Oppgåve 2 - Lag [manifest](https://developers.google.com/web/fundamentals/engage-and-retain/web-app-manifest/)
 Web App Manifestet er ei enkel JSON fil som lar deg kontrollere korleis applikasjonen din vil sjå ut og oppføre seg dersom den blir lagra som snarvei på smarttelefonar. Les meir om Web App Manifest [her](https://developers.google.com/web/fundamentals/engage-and-retain/web-app-manifest/).
 > TODO
 
-## Oppgåve 2 - Lag [App Shell](https://developers.google.com/web/fundamentals/architecture/app-shell)
+## Oppgåve 3 - Lag [App Shell](https://developers.google.com/web/fundamentals/architecture/app-shell)
 App "shell" er minimum av javascript, html og css som trengs for at applikasjonen skal kunne laste og rendre eit GUI til brukaren. Les meir om App Shell [her](https://developers.google.com/web/fundamentals/architecture/app-shell). I denne oppgåva skal du lagre alle filene i vårt app shell i cache. Når du er ferdig skal du kunne inspisere `Application > Cache > Cache Storage` i Chrome Devtools og sjå alle filene lista ut der.
 > Hint! Dette er filene i vårt app shell:
 
@@ -76,7 +76,7 @@ const appShellFiles = [
 ];
 ```
 
-## Oppgåve 3 - Returner App Shell frå cache
+## Oppgåve 4 - Returner App Shell frå cache
 I forrige oppgåve lagra vi alle filene som inngår i App Shell i cache. I denne oppgåva skal vi returnere desse filene fra cache i staden for å gå på nettverket for å finne dei. Når du er ferdig skal du kunne sjå i fanen `Network` i Chrome Dev Tools at desse filene blir returnert frå cache, eller om du har ein debugging proxy ala. [Fiddler](http://www.telerik.com/fiddler) så skal du ikkje sjå desse filene i nettverkstrafikken.
 > Hint! Ved nettverksforespørsler blir eventen `fetch` fyrt.
 
@@ -89,7 +89,7 @@ const getCachedFiles = e =>
     .catch(handleOffline(e));
 ```
 
-## Oppgåve 3 - Vis `offline.html` når appen blir lasta uten internettilkobling
+## Oppgåve 5 - Vis `offline.html` når appen blir lasta uten internettilkobling
 Vi har laga ei enkel html-side vi skal vise når vi ikkje har internettilkobling, som erstatning for den kjedelige chrome-sida `This site can’t be reached`. Når denne oppgåva er ferdig skal vi kunne sjå vår custom offline-side når du laster appen på nytt uten nett.
 > Hint! Når `e.request.mode` er `'navigate'` i `fetch` event, så betyr dette at dette er lasting av nettside og ikkje lasting av ein ressurs (css, js, etc.)
 
@@ -114,7 +114,7 @@ const appShellFiles = [
 ];
 ```
 
-## Oppgåve 5 - Oppdater data cache (ansatt-data) når web appen blir lasta og vi har internettilkobling
+## Oppgåve 6 - Oppdater data cache (ansatt-data) når web appen blir lasta og vi har internettilkobling
 Vi _har_ allerede ansatt-data i cache, men det er jo litt synd om denne dataen aldri blir oppdatert! Det skal du få orden på no. Når denne oppgåva er gjort skal du kunne oppdatere statusen din, gå tilbake til hovudsida og sjå at den nye statusen din er satt. Gå offline og verifiser at den nye statusen fortsatt er satt. Før du begynner må du slå av `Update on reload` i Chrome devtools, under `Application > Service Workers`.
 > Hint! Lytteren vi har registrert på eventen `fetch` vil bli trigget når `getEmployees` blir kalt. Ellers kan det være greit å vite at `navigator.onLine` returnerer ein `boolean` som kan bli nyttig.
 
@@ -129,11 +129,11 @@ const fetchEmployeeData = request =>
       .catch(error => { /* No internet connection */ });
 ```
 
-## Oppgåve 6 - Lagre profilbilder i cache for offline bruk
+## Oppgåve 7 - Lagre profilbilder i cache for offline bruk
 I denne oppgåva skal du forsøke å lagre profilbildene i cache slik at vi får ein fullgod opplevelse, også offline.
 > Hint! `fetch(url)` returnerer promise som resolver med eit response objekt. Les meir på [developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch). Ansatt-data finnes [her](https://sonat-fagdag-pwa.firebaseio.com/employees.json).
 
-## Oppgåve 7 - Oppdater status offline, synkroniser når du får tilbake internettforbindelsen
+## Oppgåve 8 - Oppdater status offline, synkroniser når du får tilbake internettforbindelsen
 Bruk indexdb til å oppdatere status for ansatte når du er offline. Når du igjen får nettverk bruker du `sw.js` til å synkronisere database med lokal data.
 > Her har du komt lenger enn forfatteren, så du er on your own. Indexdb er kjent for å ha eit litt vanskelig API å jobbe med, men det finnes pakkar som feks. [idb](https://www.npmjs.com/package/idb) som tilbyr eit meir vennleg API på toppen av indexdb.
 
