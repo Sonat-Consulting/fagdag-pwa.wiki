@@ -106,7 +106,7 @@ const getCachedFiles = e =>
 Vi har laga ei enkel html-side vi skal vise når vi ikkje har internettilkobling, som erstatning for den kjedelige chrome-sida `This site can’t be reached`. Når denne oppgåva er ferdig skal vi kunne sjå vår custom offline-side når du laster appen på nytt uten nett.
 > Hint! Når `e.request.mode` er `'navigate'` i `fetch` event, så betyr dette at dette er lasting av nettside og ikkje lasting av ein ressurs (css, js, etc.)
 
-## Oppgåve 6 - Lagre applikasjonsdata (kontaktinformasjon) i cache eller i indexdb
+## Oppgåve 6 - Lagre applikasjonsdata (ansatt-data) i cache eller i indexdb
 Vi opererer med relativt statiske data, som kontaktinformasjon. Denne informasjonen lar seg fint lagre i cache slik at den er tilgjengeleg også offline. Bruk `sw.js` til å lagre desse dataene i tillegg til statiske filer som css, js og html. Når du har gjort denne oppgåva skal du kunne huke av `Offline`, under `Application > Service Workers` og fortsatt få opp ansattdata når du laster sida på nytt.
 > Hint! Det kan være lurt å lage ein eigen cache-indeks for desse dataene slik at cache kan invalideres separat.
 
