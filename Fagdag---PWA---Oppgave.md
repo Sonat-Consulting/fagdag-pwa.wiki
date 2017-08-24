@@ -77,7 +77,7 @@ const appShellFiles = [
 ```
 
 ## Oppgåve 3 - Returner App Shell frå cache
-I forrige oppgåve lagra vi alle filene som inngår i App Shell i cache. I denne oppgåva skal vi returnere desse filene fra cache i staden for å gå på nettverket for å finne dei. Når du er ferdig skal du kunne sjå i fanen `Network` i Chrome Dev Tools at desse filene blir returnert frå cache. 
+I forrige oppgåve lagra vi alle filene som inngår i App Shell i cache. I denne oppgåva skal vi returnere desse filene fra cache i staden for å gå på nettverket for å finne dei. Når du er ferdig skal du kunne sjå i fanen `Network` i Chrome Dev Tools at desse filene blir returnert frå cache, eller om du har ein debugging proxy ala. [Fiddler](http://www.telerik.com/fiddler) så skal du ikkje sjå desse filene i nettverkstrafikken.
 > Hint! Ved nettverksforespørsler blir eventen `fetch` fyrt.
 
 > Hint! Dersom du står fast kan kanskje metoden under være til hjelp.
