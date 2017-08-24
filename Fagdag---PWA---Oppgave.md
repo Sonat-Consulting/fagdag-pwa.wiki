@@ -24,7 +24,7 @@
 - Google Chrome
 
 ## Kom i gang
-- Fork [dette repoet](https://github.com/jonalu/fagdag-pwa)
+- Fork [dette repoet](https://github.com/Sonat-Consulting/fagdag-pwa)
 - Hent ned koden
 
 ```
