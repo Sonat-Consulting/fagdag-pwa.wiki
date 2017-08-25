@@ -45,7 +45,7 @@ npm start
 
 ## Oppgåve 1 - Service worker (`sw.js`)
 Vi skal lage service workeren vår (`sw.js`) som seinare skal ta seg av å lagre filer og eventuell applikasjons-data i cache.
-- Huk av checkboxen `Update on reload` under fanen `Application` i Chrome dev tools
+- Huk av checkboxen `Update on reload` under fanen `Application > Service Workers` i Chrome dev tools
 - Registrer lyttere for eventene `install` og `fetch`.
 - Logg ei melding i callback på følgande måte.
 > Hint! `sw.js` du skal jobbe på ligger under `/src/`
